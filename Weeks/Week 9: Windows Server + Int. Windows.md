@@ -22,7 +22,7 @@ Note that these are niche; only use if in a pinch
 voidtools are godly tho get that
 
 ## Local Security Policies
-copy/paste this later from GC - too many to type
+
 
 ## Windows Event Viewer
 How to Open Event Viewer
@@ -72,8 +72,9 @@ need help? Look up netstat command prompts and go to the Microsoft website
 1. Windows Domains
 Domains are a group of users/computers managed by a business, used for ease of sharing user info and security policies
 2. Active Directory
-An application that is a can
-3.
+An application that is a centralized approach to administer components.
+3. Domain Controller
+applies GPOs globally
 ## Active Directory domain services
 - catalogue of info of all objects, like users or machines
 - you can look up objects, find attributes, and modify them
