@@ -22,31 +22,87 @@ Note that these are niche; only use if in a pinch
 voidtools are godly tho get that
 
 ## Local Security Policies
-Administrator account status: Disabled
-Block Microsoft accounts: Users can’t add or log on with Microsoft accounts 
-Guest account status: Disabled 
-Limit blank passwords to console logon: Enabled 
-Audit access of global system objects: Disabled 
-Audit use of Backup/Restore privilege: Disabled
-Force audit subcategory settings: Enabled
-Shutdown if unable to log security audits: Enabled?
-DCOM machine access restrictions No remote access for all accounts DCOM machine launch restrictions No remote launch/activation Allow undock without logging on Disabled Format/eject removable media Admins + Interactive Users Prevent users installing printer drivers Enabled Encrypt/sign secure channel data (always) Enabled Encrypt secure channel data when possible Enabled Sign secure channel data when possible Enabled Disable machine account password changes Disabled Maximum machine account password age 90 days Require strong session key Enabled Display user info when session locked Do not display user information Do not display last user name Enabled Do not require CTRL+ALT+DEL Disabled Machine account lockout threshold 5 invalid attempts Machine inactivity limit 900 seconds Number of cached logons 4 logons Prompt before password expiration 14 days Require DC authentication to unlock Disabled Require smart card Disabled Smart card removal behavior Lock workstation MS Network Client: Sign communications always Enabled MS Network Client: Sign if server agrees Enabled Send unencrypted password to SMB servers Disabled MS Network Server: Idle session time 15 minutes MS Network Server: Sign communications always Enabled MS Network Server: Sign if client agrees Enabled Disconnect clients when logon hours expire Enabled Server SPN target name validation Accept if provided by client Allow anonymous SID/Name translation Disabled Do not allow anonymous SAM enumeration Enabled Do not allow anonymous SAM + share  
+- Administrator account status: Disabled
+- Block Microsoft accounts: Users can’t add or log on with Microsoft accounts 
+- Guest account status: Disabled 
+- Limit blank passwords to console logon: Enabled
+- Audit access of global system objects: Disabled 
+- Audit use of Backup/Restore privilege: Disabled
+- Force audit subcategory settings: Enabled
+- Shutdown if unable to log security audits: Enabled (?) ***NOTE that this may shut down your computer if used in scripts***
+- DCOM machine access restrictions: No remote access for all accounts
+- DCOM machine launch restrictions: No remote launch/activation
+- Allow undock without logging on: Disabled
+- Format/eject removable media: Admins + Interactive Users
+- Prevent users installing printer drivers: Enabled
+- Encrypt/sign secure channel data (always): Enabled
+- Encrypt secure channel data when possible: Enabled
+- Sign secure channel data when possible: Enabled
+- Disable machine account password changes: Disabled
+- Maximum machine account password age: 90 days
+- Require strong session key: Enabled
+- Display user info when session locked: Do not display user information
+- Do not display last user name: Enabled
+- Do not require CTRL+ALT+DEL Disabled
+- Machine account lockout threshold: 5 invalid attempts
+- Machine inactivity limit: 900 seconds
+- Number of cached logons: 4 logons
+- Prompt before password expiration: 14 days
+- Require DC authentication to unlock: Disabled
+- Require smart card: Disabled
+- Smart card removal behavior: Lock workstation
+- MS Network Client: Sign communications always Enabled
+- MS Network Client: Sign if server agrees Enabled
+- Send unencrypted password to SMB servers: Disabled
+- MS Network Server: Idle session time 15 minutes
+- MS Network Server: Sign communications always Enabled
+- MS Network Server: Sign if client agrees Enabled
+- Disconnect clients when logon hours expire Enabled
+- Server SPN target name validation: Accept if provided by client
+- Allow anonymous SID/Name translation: Disabled
+- Do not allow anonymous SAM enumeration: Enabled
+- Do not allow anonymous SAM + share enumeration: Enabled
+- Do not store passwords/credentials for network auth: Enabled 
+- Let Everyone permissions apply to anonymous users: Disabled 
 
-enumeration Enabled
-
-Policy Setting Policy Setting Do not store passwords/credentials for network auth Enabled Let Everyone permissions apply to anonymous  
-
-usersDisabled 
-
-Named Pipes accessible anonymously Blank Remotely accessible registry paths Blank Remotely accessible registry paths/sub-paths Blank Restrict anonymous access to Named  
-
-Pipes/Shares Enabled 
-
-Shares accessible anonymously Blank Sharing/security model for local accounts Classic – local users authenticate as themselves 
-
-Allow Local System to use computer identity for NTLM Enabled Allow LocalSystem NULL session fallback Disabled 
-
-Allow PKU2U authentication requests Disabled Kerberos encryption types RC4-HMAC-MD5, AES128, AES256, Future Do not store LAN Manager hash Enabled Force logoff when logon hours expire Enabled LAN Manager authentication level NTLMv2 only; Refuse LM & NTLM LDAP client signing requirements Negotiate signing Minimum NTLM SSP client session security NTLMv2 + 128-bit encryption Minimum NTLM SSP server session security NTLMv2 + 128-bit encryption Restrict NTLM: Incoming traffic Deny all accounts Restrict NTLM authentication in domain Deny all Restrict NTLM: Outgoing traffic Deny all Recovery Console: Automatic admin logon Disabled Recovery Console: Floppy/all drives access Disabled Allow shutdown without logon Disabled Clear virtual memory page-file Disabled Use FIPS algorithms Disabled Require case insensitivity for non-Windows subsystems Enabled Strengthen default permissions Enabled Optional subsystems Blank Use Certificate Rules for SRP Disabled UAC: Admin Approval Mode for Built-in Administrator Enabled Allow UIAccess without secure desktop Disabled UAC: Admin elevation prompt behavior Prompt for consent on secure desktop UAC: Standard user elevation Automatically deny Detect application installations Enabled Only elevate signed/validated executables Disabled UIAccess apps in secure locations Enabled Run all administrators in Admin Approval Mode Enabled Switch to secure desktop for elevation Enabled Virtualize file/registry write failures Enabled
+- Named Pipes accessible anonymously: Blank
+- Remotely accessible registry paths: Blank
+- Remotely accessible registry paths/sub-paths: Blank
+- Restrict anonymous access to Named Pipes/Shares: Enabled 
+- Shares accessible anonymously: Blank
+- Sharing/security model for local accounts: Classic – local users authenticate as themselves 
+- Allow Local System to use computer identity for NTLM: Enabled 
+- Allow LocalSystem NULL session fallback: Disabled 
+- Allow PKU2U authentication requests: Disabled
+- Kerberos encryption types: RC4-HMAC-MD5, AES128, AES256, Future
+- Do not store LAN Manager hash: Enabled
+- Force logoff when logon hours expire: Enabled
+- LAN Manager authentication level: NTLMv2 only; Refuse LM & NTLM
+- LDAP client signing requirements: Negotiate signing
+- Minimum NTLM SSP client session security: NTLMv2 + 128-bit encryption
+- Minimum NTLM SSP server session security: NTLMv2 + 128-bit encryption
+- Restrict NTLM: Incoming traffic: Deny all accounts
+- Restrict NTLM authentication in domain: Deny all
+- Restrict NTLM: Outgoing traffic: Deny all
+- Recovery Console: Automatic admin logon: Disabled
+- Recovery Console: Floppy/all drives access: Disabled
+- Allow shutdown without logon: Disabled
+- Clear virtual memory page-file: Disabled
+- Use FIPS algorithms: Disabled
+- Require case insensitivity for non-Windows subsystems: Enabled
+- Strengthen default permissions: Enabled
+- Optional subsystems: Blank
+- Use Certificate Rules for SRP: Disabled
+- UAC: Admin Approval Mode for Built-in Administrator: Enabled
+- Allow UIAccess without secure desktop: Disabled
+- UAC: Admin elevation prompt behavior: Prompt for consent on secure desktop
+- UAC: Standard user elevation: Automatically deny
+- Detect application installations: Enabled
+- Only elevate signed/validated executables: Disabled
+- UIAccess apps in secure locations: Enabled
+- Run all administrators in Admin Approval Mode: Enabled
+- Switch to secure desktop for elevation: Enabled
+- Virtualize file/registry write failures: Enabled
 
 
 
