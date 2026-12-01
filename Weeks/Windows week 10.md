@@ -1,6 +1,12 @@
 # Windows time 11/30/26
 TODO: 
 Script things in regedit/configs
+Script Config Security Policies
+Checklist should say "check windows check scheduler, make and delete tasks as README states"
+"Check GPedit for exclusions"
+"Do RegEdit IF given specific configs, from forns or whatever"
+"Do RegEditor and look for funky names, look for sus names, search Google and kill if bad"
+
 
 # Windows Task Scheduler 
 General tab shows general stuff about tasks
@@ -167,7 +173,7 @@ GPOs = Group Policy Objects
 - a collection of settings that can be applied to OUs
 - in state you will be configuring a local group; you'll do OUs.
 - Win + R > gpmc.msc
-- windows search > "group policy"
+- Windows search > "Group policy"
 ### Config Security Policy
 Scripts here: go to a blank VM, set policies, export to script
 STIGS are bad
@@ -179,5 +185,3 @@ R-C given GPO > edit > apply configs
 To sync immediately, do
 
 [something, under Active Directory in slides]
-
-shown example and then freedom
