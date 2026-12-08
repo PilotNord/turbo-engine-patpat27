@@ -1,4 +1,5 @@
-Windows Server
+Windows Server and Windows
+todo: GC SMB Signing and LDAP signing
 
 # More Active Directory
 - Start with a clean slate, Default GP on Windows instance
