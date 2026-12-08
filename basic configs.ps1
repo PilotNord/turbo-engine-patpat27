@@ -114,7 +114,7 @@ if ($answer -eq 'y') {
     echo N | gpupdate /force
     echo "everything done"
 } else {
-    echo "???? f u vincent and chase"
+    echo "???? F.U. vincent and chase"
 }
 
 
