@@ -106,7 +106,7 @@ echo "[7] restrictions"
 Set-NetFirewallProfile -Profile Domain,Private,Public -Enabled True
 Set-NetFirewallProfile -Profile Domain,Private,Public -DefaultInboundAction Block -DefaultOutboundAction Allow
 Set-NetFirewallProfile -Profile Domain,Private,Public -LogAllowed True -LogBlocked True -LogMaxSizeKilobytes 16384
-echo "[8] The Chinese Great Firewall"
+echo "[8] The Chinese Great Firewalll"
 
 $answer = Read-Host "YOU READY GUYS???? (y/n)"
 
