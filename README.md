@@ -24,6 +24,7 @@
 
 <p align="center">
   We love computers and brain fluid, huzzah!
+  Our goal is to refine skills and hone scripts.
 </p>
 
 <p align="center">◆ ━━━━━━━━━━━━━━━━━━━━ ◆</p>
