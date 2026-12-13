@@ -24,7 +24,7 @@
 
 <p align="center">
   We love computers and brain fluid, huzzah!
-  Our goal is to refine skills and hone scripts.
+  Our goal is to refine skills and get 3-5 working scripts.
 </p>
 
 <p align="center">◆ ━━━━━━━━━━━━━━━━━━━━ ◆</p>
